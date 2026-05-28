@@ -1,0 +1,312 @@
+EmpID,Department,Position,Salary,Attrition_Probability
+10026,Production       ,Production Technician I,62506,0.085
+10084,IT/IS,Sr. DBA,104437,0.66
+10196,Production       ,Production Technician II,64955,0.695
+10088,Production       ,Production Technician I,64991,0.515
+10069,Production       ,Production Technician I,50825,0.765
+10002,Production       ,Production Technician I,57568,0.215
+10194,Software Engineering,Software Engineer,95660,0.14
+10062,Production       ,Production Technician I,59365,0.185
+10114,Production       ,Production Technician I,47837,0.055
+10250,IT/IS,IT Support,50178,0.06
+10252,Production       ,Production Technician I,54670,0.75
+10242,Production       ,Production Technician I,47211,0.695
+10012,IT/IS,Data Analyst,92328,0.175
+10265,Production       ,Production Technician I,58709,0.135
+10066,Production       ,Production Technician I,52505,0.735
+10061,Production       ,Production Technician I,57834,0.695
+10023,Production       ,Production Technician II,70131,0.11
+10055,Production       ,Production Technician I,59026,0.175
+10245,IT/IS,Database Administrator,110000,0.755
+10277,Production       ,Production Technician I,53250,0.25
+10046,Production       ,Production Technician I,51044,0.145
+10226,Production       ,Production Technician I,64919,0.1
+10003,Production       ,Production Technician I,62910,0.395
+10294,Production       ,Production Technician II,66441,0.145
+10267,Production       ,Production Technician II,57815,0.735
+10199,IT/IS,Enterprise Architect,103613,0.665
+10081,Admin Offices,Sr. Accountant,106367,0.11
+10175,Production       ,Production Manager,74312,0.14
+10177,Production       ,Production Technician I,53492,0.69
+10238,Admin Offices,Accountant I,63000,0.035
+10184,Production       ,Production Technician II,65288,0.115
+10203,Production       ,Production Technician I,64375,0.08
+10188,Sales,Area Sales Manager,74326,0.69
+10107,Production       ,Production Technician II,63763,0.25
+10181,Production       ,Production Technician II,62162,0.25
+10150,Software Engineering,Software Engineering Manager,77692,0.21
+10001,Production       ,Production Manager,72640,0.215
+10085,Software Engineering,Software Engineer,93396,0.075
+10115,Production       ,Production Technician I,52846,0.05
+10082,IT/IS,Sr. DBA,100031,0.05
+10040,Sales,Area Sales Manager,71860,0.18
+10067,Production       ,Production Technician I,61656,0.12
+10108,IT/IS,BI Director,110929,0.17
+10210,Production       ,Production Technician I,54237,0.145
+10154,Production       ,Production Technician I,60380,0.11
+10200,Sales,Area Sales Manager,66808,0.13
+10240,Production       ,Production Technician I,64786,0.65
+10168,Production       ,Production Technician I,64816,0.115
+10220,IT/IS,IT Support,68678,0.04
+10275,Production       ,Production Technician II,64066,0.7
+10269,Production       ,Production Technician II,59369,0.37
+10029,Production       ,Production Technician I,50373,0.175
+10261,Production       ,Production Technician I,63108,0.055
+10292,Production       ,Production Technician I,59144,0.75
+10282,Production       ,Production Manager,68051,0.585
+10019,Production       ,Director of Operations,170500,0.085
+10094,Production       ,Production Technician I,63381,0.055
+10193,IT/IS,Data Analyst,83552,0.065
+10132,Production       ,Production Technician I,56149,0.11
+10083,IT/IS,Sr. Network Engineer,92329,0.135
+10099,Sales,Sales Manager,65729,0.1
+10212,IT/IS,Sr. Network Engineer,85028,0.06
+10056,Production       ,Production Technician I,57583,0.125
+10143,Production       ,Production Technician II,56294,0.21
+10311,Production       ,Production Technician I,56991,0.165
+10070,Production       ,Production Technician I,55722,0.69
+10155,Software Engineering,Software Engineer,101199,0.295
+10306,Sales,Area Sales Manager,61568,0.205
+10100,Production       ,Production Technician II,58275,0.715
+10310,Production       ,Production Technician I,53189,0.465
+10197,IT/IS,BI Developer,96820,0.01
+10276,Production       ,Production Technician I,51259,0.565
+10304,Sales,Area Sales Manager,59231,0.12
+10284,Production       ,Production Technician I,61584,0.38
+10207,Production       ,Production Technician I,46335,0.205
+10133,IT/IS,IT Support,70621,0.045
+10028,IT/IS,IT Manager - Support,138888,0.4
+10006,Sales,Area Sales Manager,74241,0.37
+10105,Production       ,Production Manager,75188,0.2
+10211,Production       ,Production Technician I,62514,0.125
+10064,Production       ,Production Technician I,60070,0.75
+10247,Production       ,Production Technician I,48888,0.195
+10235,Production       ,Production Technician I,54285,0.11
+10299,Production       ,Production Technician II,56847,0.23
+10280,Production       ,Production Technician I,60340,0.905
+10296,Production       ,Production Technician I,59124,0.81
+10290,Software Engineering,Software Engineer,99280,0.75
+10263,Production       ,Production Technician II,71776,0.14
+10136,Production       ,Production Technician II,65902,0.195
+10189,Production       ,Production Technician I,57748,0.375
+10308,Production       ,Production Technician I,64057,0.2
+10309,IT/IS,Network Engineer,53366,0.105
+10049,Production       ,Production Technician I,58530,0.195
+10093,Production       ,Production Technician II,72609,0.815
+10163,Production       ,Production Technician II,55965,0.625
+10305,Sales,Area Sales Manager,70187,0.725
+10015,IT/IS,IT Director,178000,0.085
+10080,Admin Offices,Sr. Accountant,99351,0.1
+10258,Sales,Area Sales Manager,67251,0.285
+10273,IT/IS,IT Support,65707,0.115
+10111,Production       ,Production Technician I,52249,0.075
+10257,Production       ,Production Technician I,53171,0.435
+10159,Production       ,Production Technician I,51337,0.24
+10122,Production       ,Production Technician I,51505,0.74
+10142,Sales,Area Sales Manager,59370,0.635
+10283,Production       ,Production Technician I,54933,0.86
+10018,Production       ,Production Technician I,57815,0.19
+10255,Sales,Area Sales Manager,61555,0.345
+10246,IT/IS,Database Administrator,114800,0.88
+10228,IT/IS,IT Support,74679,0.1
+10243,Production       ,Production Technician I,53018,0.14
+10031,Production       ,Production Technician I,59892,0.16
+10300,Production       ,Production Technician II,68898,0.47
+10101,IT/IS,IT Support,61242,0.035
+10237,Production       ,Production Technician II,66825,0.25
+10051,Production       ,Production Technician I,48285,0.15
+10218,Production       ,Production Technician II,66149,0.125
+10256,Production       ,Production Technician I,49256,0.135
+10098,Production       ,Production Manager,62957,0.02
+10059,Production       ,Production Technician I,63813,0.745
+10234,IT/IS,BI Developer,99020,0.29
+10109,Sales,Area Sales Manager,71707,0.74
+10125,Production       ,Production Technician I,54828,0.605
+10074,Production       ,Production Technician II,64246,0.32
+10097,Production       ,Production Technician I,52177,0.68
+10007,Production       ,Production Technician I,62065,0.09
+10129,Production       ,Production Technician I,46998,0.25
+10075,Production       ,Production Technician II,68099,0.845
+10167,Sales,Area Sales Manager,70545,0.22
+10195,Production       ,Production Technician II,63478,0.68
+10112,IT/IS,Database Administrator,97999,0.055
+10272,Sales,Director of Sales,180000,0.135
+10182,Admin Offices,Administrative Assistant,49920,0.34
+10248,Production       ,Production Technician I,55425,0.14
+10201,Production       ,Production Technician II,69340,0.135
+10214,Production       ,Production Technician II,64995,0.105
+10160,Production       ,Production Technician II,68182,0.69
+10289,Production       ,Production Manager,83082,0.75
+10139,Production       ,Production Technician I,51908,0.045
+10227,Production       ,Production Technician I,61242,0.135
+10236,Production       ,Production Technician I,45069,0.225
+10009,Production       ,Production Technician II,60724,0.105
+10060,Production       ,Production Technician I,60436,0.29
+10034,Production       ,Production Technician I,46837,0.78
+10156,IT/IS,Database Administrator,105700,0.555
+10036,Production       ,Production Technician II,63322,0.01
+10138,Production       ,Production Technician I,61154,0.66
+10244,Sales,Sales Manager,68999,0.68
+10192,Production       ,Production Technician I,50482,0.225
+10231,Sales,Area Sales Manager,65310,0.31
+10089,Executive Office,President & CEO,250000,0.54
+10166,Production       ,Production Technician I,54005,0.35
+10170,Production       ,Production Technician I,45433,0.87
+10208,Production       ,Production Technician I,46654,0.235
+10176,Production       ,Production Technician I,63973,0.145
+10165,Sales,Area Sales Manager,71339,0.135
+10113,IT/IS,Sr. Network Engineer,93206,0.035
+10092,Production       ,Production Manager,82758,0.78
+10106,Production       ,Production Technician II,66074,0.685
+10052,Production       ,Production Technician I,46120,0.205
+10038,Admin Offices,Accountant I,64520,0.095
+10249,Production       ,Production Technician II,61962,0.76
+10232,IT/IS,Senior BI Developer,81584,0.09
+10087,Production       ,Production Technician I,63676,0.86
+10134,Admin Offices,Shared Services Manager,93046,0.12
+10251,Production       ,Production Technician I,64738,0.075
+10103,Sales,Area Sales Manager,70468,0.125
+10017,Production       ,Production Manager,77915,0.12
+10186,Production       ,Production Technician I,52624,0.785
+10137,Production       ,Production Technician II,63450,0.095
+10008,IT/IS,IT Support,51777,0.055
+10096,Production       ,Production Technician II,67237,0.815
+10035,Production       ,Production Technician II,73330,0.33
+10057,Production       ,Production Technician I,52057,0.215
+10004,Production       ,Production Technician I,47434,0.845
+10191,Production       ,Production Technician I,52788,0.82
+10219,Production       ,Production Technician I,45395,0.235
+10077,Production       ,Production Technician II,62385,0.085
+10073,Production       ,Production Technician II,68407,0.87
+10279,Production       ,Production Technician I,61349,0.03
+10110,Software Engineering,Software Engineer,105688,0.175
+10053,Production       ,Production Technician I,54132,0.21
+10076,Production       ,Production Technician II,55315,0.125
+10145,Production       ,Production Technician I,62810,0.325
+10202,Sales,Area Sales Manager,63291,0.255
+10128,Production       ,Production Technician I,62659,0.26
+10068,Production       ,Production Technician I,55688,0.22
+10116,Production       ,Production Manager,83667,0.27
+10298,Production       ,Production Technician II,55800,0.585
+10213,Production       ,Production Technician II,58207,0.04
+10288,IT/IS,IT Manager - Infra,157000,0.535
+10025,Production       ,Production Technician II,72460,0.13
+10223,Production       ,Production Technician II,72106,0.1
+10151,IT/IS,Network Engineer,52599,0.09
+10254,Production       ,Production Technician I,63430,0.14
+10120,Production       ,Production Technician II,74417,0.14
+10216,Production       ,Production Technician I,57575,0.08
+10079,IT/IS,Senior BI Developer,87921,0.15
+10215,Production       ,Production Technician I,50470,0.76
+10185,Production       ,Production Technician I,46664,0.74
+10063,Production       ,Production Technician I,48495,0.09
+10037,Production       ,Production Technician I,52984,0.06
+10042,Sales,Area Sales Manager,63695,0.11
+10206,Production       ,Production Technician I,62061,0.035
+10104,Production       ,Production Technician II,66738,0.125
+10303,Production       ,Production Technician I,52674,0.625
+10078,Production       ,Production Technician II,71966,0.755
+10121,Sales,Area Sales Manager,63051,0.01
+10021,Production       ,Production Technician I,47414,0.16
+10281,Production       ,Production Technician I,53060,0.59
+10041,Sales,Area Sales Manager,68829,0.235
+10148,Production       ,Production Technician I,63515,0.7
+10005,Software Engineering,Software Engineer,108987,0.64
+10259,IT/IS,Data Analyst,93093,0.65
+10286,Production       ,Production Technician I,53564,0.865
+10297,Production       ,Production Technician II,60270,0.765
+10171,Production       ,Production Technician I,45998,0.83
+10032,Production       ,Production Technician II,57954,0.83
+10130,Production       ,Production Manager,74669,0.415
+10217,Production       ,Production Technician II,74226,0.175
+10016,IT/IS,Data Analyst,93554,0.03
+10050,Production       ,Production Technician I,64724,0.33
+10164,Production       ,Production Technician I,47001,0.215
+10124,Sales,Area Sales Manager,61844,0.21
+10187,Production       ,Production Technician I,46799,0.53
+10225,Production       ,Production Technician I,59472,0.17
+10262,Production       ,Production Technician I,46430,0.785
+10131,Software Engineering,Software Engineer,83363,0.775
+10239,IT/IS,BI Developer,95920,0.08
+10152,Production       ,Production Technician I,61729,0.215
+10140,Sales,Area Sales Manager,61809,0.305
+10058,Production       ,Production Technician I,45115,0.775
+10011,Production       ,Production Technician I,46738,0.315
+10230,Production       ,Production Technician II,64971,0.21
+10224,Production       ,Production Technician II,55578,0.745
+10047,Production       ,Production Technician I,50428,0.625
+10285,Production       ,Production Technician I,61422,0.82
+10020,Production       ,Production Technician I,63353,0.03
+10162,IT/IS,Data Analyst,89883,0.01
+10149,IT/IS,Principal Data Architect,120000,0.75
+10086,IT/IS,Data Architect,150290,0.215
+10054,Production       ,Production Technician I,60627,0.115
+10065,Production       ,Production Technician I,53180,0.395
+10198,IT/IS,IT Manager - DB,140920,0.125
+10222,IT/IS,IT Manager - DB,148999,0.76
+10126,Software Engineering,Software Engineer,86214,0.115
+10295,Production       ,Production Technician I,47750,0.28
+10260,Production       ,Production Technician I,46428,0.75
+10233,Production       ,Production Technician II,57975,0.055
+10229,IT/IS,Data Analyst ,88527,0.66
+10169,Production       ,Production Technician I,56147,0.12
+10071,Production       ,Production Technician I,50923,0.07
+10179,IT/IS,Network Engineer,50750,0.185
+10091,Production       ,Production Technician I,52087,0.235
+10178,IT/IS,Data Analyst,87826,0.035
+10039,Admin Offices,Administrative Assistant,51920,0.065
+10095,Production       ,Production Technician II,63878,0.83
+10027,Production       ,Production Technician II,60656,0.145
+10291,Sales,Sales Manager,72992,0.145
+10153,Admin Offices,Administrative Assistant,55000,0.77
+10157,Production       ,Production Technician I,58939,0.105
+10119,IT/IS,IT Support,66593,0.09
+10180,IT/IS,Sr. Network Engineer,87565,0.055
+10302,Production       ,Production Technician I,64021,0.17
+10090,Production       ,Production Manager,65714,0.495
+10030,Production       ,Production Technician I,62425,0.18
+10278,Production       ,Production Technician I,47961,0.17
+10307,Sales,Area Sales Manager,58273,0.2
+10147,Admin Offices,Accountant I,63003,0.18
+10266,Production       ,Production Technician I,61355,0.045
+10241,Sales,Area Sales Manager,60120,0.075
+10158,Production       ,Production Manager,63682,0.125
+10117,Production       ,Production Technician I,63025,0.12
+10209,Production       ,Production Technician I,59238,0.065
+10024,Software Engineering,Software Engineer,92989,0.32
+10173,IT/IS,BI Developer,90100,0.03
+10221,Production       ,Production Technician I,60754,0.685
+10146,Production       ,Production Technician II,72202,0.825
+10161,Sales,Area Sales Manager,58370,0.31
+10141,Production       ,Production Technician I,48413,0.74
+10268,Production       ,Production Technician II,67176,0.245
+10123,Production       ,Production Technician I,56339,0.11
+10013,Sales,Area Sales Manager,64397,0.095
+10287,Production       ,Production Technician I,63025,0.26
+10044,IT/IS,Network Engineer,75281,0.105
+10102,Software Engineering,Software Engineer,100416,0.725
+10270,Production       ,Production Technician II,74813,0.785
+10045,IT/IS,Network Engineer,76029,0.03
+10205,Sales,Area Sales Manager,57859,0.31
+10014,Production       ,Production Technician I,58523,0.815
+10144,Production       ,Production Manager,88976,0.12
+10253,Sales,Area Sales Manager,55875,0.155
+10118,IT/IS,Database Administrator,113999,0.83
+10022,Production       ,Production Technician I,49773,0.77
+10183,Production       ,Production Technician I,62068,0.11
+10190,Production       ,Production Technician II,66541,0.185
+10274,Production       ,Production Manager,80512,0.8
+10293,Production       ,Production Technician I,50274,0.715
+10172,IT/IS,Senior BI Developer,84903,0.055
+10127,IT/IS,Sr. Network Engineer,107226,0.225
+10072,Production       ,Production Technician I,58371,0.705
+10048,Production       ,Production Technician I,55140,0.805
+10204,Production       ,Production Technician I,58062,0.23
+10264,Production       ,Production Technician I,59728,0.265
+10033,Production       ,Production Technician II,70507,0.785
+10174,Production       ,Production Technician II,60446,0.045
+10135,Production       ,Production Technician II,65893,0.08
+10301,Production       ,Production Technician I,48513,0.735
+10010,IT/IS,CIO,220450,0.06
+10043,IT/IS,Data Analyst,89292,0.12
+10271,Production       ,Production Technician I,45046,0.535
